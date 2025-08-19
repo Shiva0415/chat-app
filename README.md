@@ -1,8 +1,24 @@
-# React + Vite
+# 💬 Chat App (MERN)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time chat application built with **MongoDB, Express, React, Node.js** and **Socket.io**. Users can register, log in, and chat instantly with friends.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- User Authentication (JWT + bcrypt)
+- Real-time messaging with Socket.io
+- One-to-one & group chats
+- Responsive UI (mobile + desktop)
+- Dark/Light mode
+
+---
+
+## 🛠 Tech Stack
+- **Frontend:** React, CSS/Tailwind
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Realtime:** Socket.io
+
+---
+
+
